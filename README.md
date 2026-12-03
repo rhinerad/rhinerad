@@ -4,6 +4,8 @@
 
 I build AI assistants that run on your own computer instead of someone else's cloud, then measure how well they do the job before and after I tune them. Based in Knoxville, TN.
 
+🌐 **[rhinerad.github.io](https://rhinerad.github.io)** has the services and results on one page.
+
 #### What I build
 
 - **Custom AI agents** — an assistant that uses your tools and files to handle a task end to end (sorting email, filling a spreadsheet, drafting tickets).
@@ -35,6 +37,14 @@ I build AI assistants that run on your own computer instead of someone else's cl
 </td>
 </tr>
 </table>
+
+#### Demos you can run yourself
+
+Each one tunes a small local model for one office job and scores it against a model ten times its size on test examples it never saw. Sample data, one-command quick start, every number written by the scripts.
+
+- **[ai-email-triage-demo](https://github.com/rhinerad/ai-email-triage-demo)**: sorts a plumbing company's inbox and drafts replies. Fine-tuning took replies ready to send from 13% to 82%.
+- **[ai-document-extractor-demo](https://github.com/rhinerad/ai-document-extractor-demo)**: invoice and work-order PDFs to spreadsheet rows. Documents with every field right went from 69% to 99%.
+- **[soc-ticket-assistant](https://github.com/rhinerad/soc-ticket-assistant)**: security alerts to plain-English tickets. Here the small model fell short even after tuning (54% right verdicts), so the answer is the 14B model (94%, no attack called harmless).
 
 #### About me
 
